@@ -4,7 +4,7 @@ Enter text (e.g. a book) into the textarea on the left, then on the right will a
 
 Also, select the type of quotation marks used from the drop-down menu to centre all the dialogue/quotes.
 
-Press the red and green buttons on the far-right of the page to highlight and scroll to the previous or next line respectively.
+Press the red (left) and green (right) buttons on the far-right of the page to highlight and scroll to the previous or next line respectively.
 
 ### File attributes.bat
 
