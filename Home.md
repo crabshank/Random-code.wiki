@@ -6,10 +6,12 @@ Also, select the type of quotation marks used from the drop-down menu to centre 
 
 Press the red (left) and green (right) buttons on the far-right of the page to highlight and scroll to the previous or next line respectively.
 
+Also, the green button will start reading aloud (TTS) from the next line if volume >=0.1; press the red button to stop the reading.
+
 ### File attributes.bat
 
 Enter your (full) file/directory path (with or without quotes) and the console will print all the non-blank file attributes.
 
 ### Football pitch 105m X 68m.png
 
-Image of a standard football pitch (1px=1 inch; 5 inch lines).
+Image of a standard football pitch, completely in metric and with 12cm wide pitch markings (scaled).
