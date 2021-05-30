@@ -15,3 +15,9 @@ Enter your (full) file/directory path (with or without quotes) and the console w
 ### Football pitch 105m X 68m.png
 
 Image of a standard football pitch, completely in metric and with 12cm wide pitch markings (scaled).
+
+### crosshair circle with lines.ani
+
+Cursor for windows:
+
+![](https://i.imgur.com/M3hMK8W.png)
