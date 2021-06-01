@@ -21,3 +21,7 @@ Image of a standard football pitch, completely in metric and with 12cm wide pitc
 Cursor for windows:
 
 ![](https://i.imgur.com/M3hMK8W.png)
+
+### unknown_files.reg
+
+Sets all unknown files to open with [HxD](https://mh-nexus.de/en/downloads.php?product=HxD20) by default; edit to set it to your own desired program.
