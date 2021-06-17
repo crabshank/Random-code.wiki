@@ -8,6 +8,8 @@ Press the red (left) and green (right) buttons on the far-right of the page to h
 
 Also, the green button will start reading aloud (TTS) from the next line if volume >=0.1; press the red button to stop the reading.
 
+Has a draggable vertical bar that adjusts the max width of the split lines of text.
+
 ### File attributes.bat
 
 Enter your (full) file/directory path (with or without quotes) and the console will print all the non-blank file attributes.
