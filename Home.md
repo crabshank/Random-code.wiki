@@ -58,7 +58,7 @@ e.g.
 call "...\file_find_replacer.bat" "C:\Root" "test file.txt"
 ```
 
-In this situation, the instances of "test file.txt" in subdir1 and subdir2 will be replace by the one in C:\root
+In this situation, the instances of "test file.txt" in subdir1 and subdir2 will be replaced by the one in C:\root
 
 
 
