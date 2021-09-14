@@ -27,3 +27,40 @@ Cursor for windows:
 ### unknown_files.reg
 
 Sets all unknown files to open with [HxD](https://mh-nexus.de/en/downloads.php?product=HxD20) by default; edit to set it to your own desired program.
+
+### file_find_replacer.bat
+
+For calling with another .bat file structured like so:
+
+```
+call "...\file_find_replacer.bat" "C:\Program Files\AvsPmod\plugins\" "avisynth_c.h"
+call "...\file_find_replacer.bat" "C:\Program Files\AvsPmod\plugins\" "config.h"
+...
+```
+
+The first string is the location of file_find_replacer.bat
+The second string is both the directory containing the file named with the third string and the directory, along with its subdirectories, that will be searched for replacement.
+The third string is the name of the files in the second string's subdirectories that will be replaced and the file in the second string's directory that will replace them.
+
+e.g.
+
+> C:\Root
+> > test file.txt (new)
+> > > subdir1
+> > > > test file.txt (old)
+
+> > > subdir2
+> > > > test file.txt (old)
+
+> > > subdir3
+
+```
+call "...\file_find_replacer.bat" "C:\Root" "test file.txt"
+```
+
+In this situation, the instances of "test file.txt" in subdir1 and subdir2 will be replace by the one in C:\root
+
+
+
+
+
