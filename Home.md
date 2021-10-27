@@ -61,3 +61,9 @@ call "...\file_find_replacer.bat" "C:\Root" "test file.txt"
 In this situation, the instances of "test file.txt" in subdir1 and subdir2 will be replaced by the one in C:\root
 
 N.B. Does not work with hidden files.
+
+### iFrame page switcher.html
+
+Input URLs into the textarea (one per line) and switch between them.
+
+N.B. Will need to use [this Chrome extension](https://github.com/crabshank/Chrome-Ignore-X-Frame), or another extension that ignores X-frame options, for this to work on most sites.
