@@ -10,9 +10,13 @@ Also, the green button will start reading aloud (TTS) from the next line if volu
 
 Has a draggable vertical bar that adjusts the max width of the split lines of text.
 
+***
+
 ### File attributes.bat
 
 Enter your (full) file/directory path (with or without quotes) and the console will print all the non-blank file attributes.
+
+***
 
 ### 105_x_68m_Football_pitch_metric.svg
 
@@ -30,15 +34,21 @@ svg.marking {
 }
 ```
 
+***
+
 ### crosshair circle with lines.ani
 
 Cursor for windows:
 
 ![](https://i.imgur.com/M3hMK8W.png)
 
+***
+
 ### unknown_files.reg
 
 Sets all unknown files to open with [HxD](https://mh-nexus.de/en/downloads.php?product=HxD20) by default; edit to set it to your own desired program.
+
+***
 
 ### file_find_replacer.bat
 
@@ -73,6 +83,8 @@ call "...\file_find_replacer.bat" "C:\Root" "test file.txt"
 In this situation, the instances of "test file.txt" in subdir1 and subdir2 will be replaced by the one in C:\root
 
 N.B. Does not work with hidden files.
+
+***
 
 ### iFrame page switcher.html
 
