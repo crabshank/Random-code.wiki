@@ -14,9 +14,9 @@ Has a draggable vertical bar that adjusts the max width of the split lines of te
 
 Enter your (full) file/directory path (with or without quotes) and the console will print all the non-blank file attributes.
 
-### Football pitch 105m X 68m.png
+### 105_x_68m_Football_pitch_metric.svg
 
-Image of a standard football pitch, completely in metric and with 12cm wide pitch markings (scaled).
+Vector image of a standard football pitch, completely in metric and with 12cm wide pitch markings (scaled).
 
 ### crosshair circle with lines.ani
 
