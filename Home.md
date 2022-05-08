@@ -24,16 +24,6 @@ Vector image of a standard football pitch, completely in metric and with 12cm wi
 
 To get a black and white image for printing, add the following CSS:
 
-```
-svg.turf {
-    background: white !important;
-    fill: white !important;
-}
-svg.marking {
-    fill: black !important;
-}
-```
-
 ***
 
 ### crosshair circle with lines.ani
