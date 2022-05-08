@@ -22,8 +22,6 @@ Enter your (full) file/directory path (with or without quotes) and the console w
 
 Vector image of a standard football pitch, completely in metric and with 12cm wide pitch markings (scaled).
 
-To get a black and white image for printing, add the following CSS:
-
 ***
 
 ### crosshair circle with lines.ani
