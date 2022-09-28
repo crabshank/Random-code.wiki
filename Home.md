@@ -28,6 +28,7 @@ Vector image of a standard football pitch, completely in metric and with 12cm wi
 
 * Click with the left/right mouse buttons to put down a marker for the home/away team.
 * Click on a marker with the middle mouse button to remove it.
+* Click on a marker with any other mouse button and hold button down with any other button to drag it.
 * Displays the distances to the left/right goal lines from the current cursor position.
 * Team names in scoreboard are editable.
 
