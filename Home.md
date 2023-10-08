@@ -44,7 +44,7 @@ Cursor for windows:
 
 ### unknown_files.reg
 
-Sets all unknown files to open with [HxD](https://mh-nexus.de/en/downloads.php?product=HxD20) by default; edit to set it to your own desired program.
+Sets all unknown file extensions to open with [HxD](https://mh-nexus.de/en/downloads.php?product=HxD20) by default; edit to set it to your own desired program.
 
 ***
 
