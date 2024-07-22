@@ -1,3 +1,7 @@
+### Random code
+
+Read a file and set its contents as an iframe src, access this data with the variable `idoc` in the console.
+
 ### Split paragraphs
 
 Enter text (e.g. a book) into the textarea on the left, then on the right will appear the text split by its punctuation marks (line breaks added).
