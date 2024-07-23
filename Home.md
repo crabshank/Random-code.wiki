@@ -1,6 +1,6 @@
 ### Random code
 
-Read a file and set its contents as an invisible iframe's src, access this data with the variable `idoc` in the console.
+Read a file and set its contents as an invisible iframe's src, access this data in the console.
 
 ***
 
