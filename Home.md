@@ -1,4 +1,4 @@
-### Random code
+### Read file.html
 
 Read a file and set its contents as an invisible iframe's src, access this data in the console.
 
